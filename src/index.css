@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@300;400;500;700&display=swap');
+
+:root {
+  --primary-pink: #ffb7c5; /* 桜色 */
+  --secondary-pink: #ffe4e1; /* ミスティローズ */
+  --accent-pink: #ff69b4; /* ホットピンク */
+  --deep-pink: #db7093; /* ペールバイオレットレッド */
+  --text-color: #5d4037; /* 濃い茶色 */
+  --bg-color: #fff0f5; /* ラベンダーブラッシュ */
+  --card-bg: #ffffff;
+  --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+
+  font-family: 'M PLUS Rounded 1c', sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-image: radial-gradient(var(--secondary-pink) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--deep-pink);
+  margin-bottom: 0.5em;
+  font-weight: 700;
+}
+
+button {
+  border-radius: 9999px; /* 丸み */
+  border: 2px solid var(--accent-pink);
+  padding: 0.6em 1.5em;
+  font-size: 1em;
+  font-weight: 700;
+  font-family: inherit;
+  background-color: white;
+  color: var(--accent-pink);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow);
+}
+
+button:hover {
+  background-color: var(--accent-pink);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto var(--primary-pink);
+}
+
+/* スクロールバーのカスタマイズ */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-pink);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--deep-pink);
+}
